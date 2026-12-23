@@ -10,34 +10,39 @@
 
 ## 👋 About me
 
-I'm a **Software Developer** and Systems Engineer with **5+ years** building web products end to end, from the UI to the APIs and cloud infrastructure behind it.
+I'm a **Software Developer** and Systems Engineer with **6+ years** of experience (since 2020) building full stack web products end to end: React and Next.js on the frontend, **Node.js** APIs and serverless functions on the backend, and the cloud infrastructure behind them.
 
 Lately my focus is on **AI**: building products that use LLMs to do real work, and using AI agents in my daily workflow to ship faster without lowering the bar on quality.
 
-- 🤖 Building apps with **LLMs** (Google Gemini) for vision, structured outputs and personalized conversations
-- 🧠 Working daily with **AI coding agents** (Claude Code) using a spec-first workflow
+- 🤖 Building apps with **LLMs** (Gemini, OpenAI) for vision, structured outputs and personalized conversations
+- 🔁 Automating workflows with AI tools like **n8n**
+- 🧠 Working daily with **AI coding agents** (Claude Code, Cursor) using a spec-first workflow
 - ☁️ Building serverless backends on **AWS** (Amplify, Lambda, Cognito, CDK) and **Supabase**
 - ⚡ Performance obsessed: took a production site from **GTmetrix D to A**, LCP **3.6s → 1.0s**
-- 💼 Currently at **TREM Group**, leading development of a customizable real estate search platform
+- 💼 Currently at **TREM Group**, as **Frontend Development Lead** of a customizable real estate search platform
 
 ## 🚀 Featured projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| 🏋️ **Fitqo** | AI fitness & nutrition tracker: snap a photo of your meal and AI estimates the macros. Also logs workouts, body progress and streaks. Installable PWA. | Next.js · AWS Amplify · Lambda · Gemini |
+| 🏋️ **[Fitqo](https://github.com/gersonjairg/fitqo)** | AI fitness & nutrition tracker: snap a photo of your meal and AI estimates the macros. Also logs workouts, body progress and streaks. Installable PWA. | Next.js · AWS Amplify · Lambda · Gemini |
 | 🗣️ **[YourLang](https://github.com/gersonjairg/yourlang)** | AI English practice app that adapts conversations to your real life: your job, hobbies and goals. | Next.js · Supabase · Gemini |
 | 📄 **Resume Studio** | "Resume as code": CV data in typed files, rendered as a pixel-perfect A4 document with inline editing, ES/EN switch and PDF export. | Next.js 15 · Tailwind 4 · Zustand |
 | 🥗 **Focus Prime** | Daily meal and progress tracker using Google Sheets as the database and Drive for photos, with PDF reports. | Next.js · NextAuth · Google APIs |
 
 ## 🛠️ Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,nodejs,tailwind,sass,graphql&perline=10" alt="Frontend and languages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=aws,supabase,firebase,postgres,docker,vite,vitest,jest,git,github&perline=10" alt="Backend, cloud and tools" />
-</p>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,vue,nuxtjs,tailwind,sass" alt="Frontend" />
 
-**AI:** Google Gemini · Claude Code · LLM structured outputs · Prompt engineering
+**Backend & data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mysql,supabase,firebase" alt="Backend and data" />
+
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vitest,jest" alt="Cloud and DevOps" />
+
+**AI**<br/>
+Google Gemini · OpenAI API · Claude Code · Cursor · GitHub Copilot · n8n · Prompt engineering · LLM structured outputs
 
 ## 📊 GitHub stats
 
